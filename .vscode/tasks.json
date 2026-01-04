@@ -1,0 +1,75 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Tic-Tac-Toe GUI",
+            "type": "shell",
+            "command": "C:/skola/ai/tictactoe/venv/Scripts/python.exe",
+            "args": ["main.py"],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Tests",
+            "type": "shell",
+            "command": "C:/skola/ai/tictactoe/venv/Scripts/python.exe",
+            "args": ["main.py", "test"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Run CLI Game",
+            "type": "shell",
+            "command": "C:/skola/ai/tictactoe/venv/Scripts/python.exe",
+            "args": ["main.py", "cli"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Train RL Policy",
+            "type": "shell",
+            "command": "C:/skola/ai/tictactoe/venv/Scripts/python.exe",
+            "args": ["main.py", "train"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Evaluate Trained Policy",
+            "type": "shell",
+            "command": "C:/skola/ai/tictactoe/venv/Scripts/python.exe",
+            "args": ["main.py", "evaluate"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        },
+        {
+            "label": "Benchmark Configurations",
+            "type": "shell",
+            "command": "C:/skola/ai/tictactoe/venv/Scripts/python.exe",
+            "args": ["main.py", "benchmark"],
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": []
+        }
+    ]
+}
